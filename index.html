@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMG · Estrategia Vigente — Socios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#26283F;
+    --navy-soft:#31344F;
+    --red:#EB4752;
+    --orange:#F98C53;
+    --cream:#FBF7F5;
+    --paper:#FFFFFF;
+    --ink:#2A2C40;
+    --muted:#75798D;
+    --line:#ECE6E6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:'Raleway',sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    padding:40px 18px 48px;
+  }
+  .page{max-width:840px;margin:0 auto}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:var(--navy);
+    border-radius:20px;
+    padding:38px 40px 34px;
+    color:#fff;
+    overflow:hidden;
+    isolation:isolate;
+  }
+  .hero .glow{
+    position:absolute;
+    width:340px;height:340px;border-radius:50%;
+    right:-120px;top:-140px;
+    background:radial-gradient(circle at center, rgba(249,140,83,.55), rgba(249,140,83,0) 70%);
+    z-index:-1;
+  }
+  .wordmark{font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:.5px;line-height:1}
+  .wordmark .amg{color:var(--red)}
+  .wordmark .dot{color:var(--orange)}
+  .hero-title{
+    font-family:'Poppins',sans-serif;font-weight:700;
+    font-size:clamp(30px,6vw,44px);line-height:1.02;
+    letter-spacing:-.5px;margin-top:22px;
+  }
+  .hero-title .accent{color:var(--orange)}
+  .thesis{
+    font-family:'Raleway',sans-serif;font-weight:500;
+    font-size:14.5px;color:#C4C6DA;max-width:56ch;margin-top:12px;
+  }
+  .hero-meta{
+    display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+    margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+    font-family:'Poppins',sans-serif;font-size:10.5px;letter-spacing:1.6px;
+    text-transform:uppercase;color:#9195AE;
+  }
+  .hero-meta b{color:#fff;font-weight:600}
+
+  /* ---------- LEGEND / MAP ---------- */
+  .map{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 8px;
+  }
+  .map-item{
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:13px 15px;
+  }
+  .map-eyebrow{
+    font-family:'Poppins',sans-serif;font-size:9.5px;font-weight:600;
+    letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);
+    display:flex;align-items:center;gap:6px;
+  }
+  .map-eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange);flex:none}
+  .map-name{font-family:'Poppins',sans-serif;font-weight:600;font-size:13px;color:var(--navy);margin:6px 0 8px;line-height:1.2}
+  .state{font-family:'Poppins',sans-serif;font-size:10px;font-weight:600;letter-spacing:.4px;padding:3px 9px;border-radius:999px;display:inline-block}
+  .state.op{background:#E7F5EE;color:#1C7A44}
+  .state.ex{background:#FDEFE6;color:#C25E1E}
+  .state.aj{background:#EDEFF7;color:#3A3E5E}
+
+  /* ---------- SECTIONS ---------- */
+  .sec{
+    background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    padding:26px 28px;margin-bottom:16px;
+    opacity:0;transform:translateY(10px);
+    animation:rise .5s ease forwards;
+  }
+  .sec:nth-of-type(1){animation-delay:.05s}
+  .sec:nth-of-type(2){animation-delay:.13s}
+  .sec:nth-of-type(3){animation-delay:.21s}
+  @keyframes rise{to{opacity:1;transform:none}}
+
+  .sec-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:16px}
+  .sec-eyebrow{
+    font-family:'Poppins',sans-serif;font-size:10px;font-weight:600;
+    letter-spacing:1.6px;text-transform:uppercase;color:var(--red);
+    display:flex;align-items:center;gap:8px;
+  }
+  .sec-eyebrow .idx{font-weight:700;color:var(--navy)}
+  .sec-eyebrow .d{width:6px;height:6px;border-radius:50%;background:var(--orange)}
+  .sec h2{
+    font-family:'Poppins',sans-serif;font-weight:700;font-size:21px;
+    letter-spacing:-.3px;color:var(--navy);margin-top:7px;line-height:1.1;
+  }
+  .state-inline{margin-top:4px}
+
+  .core{
+    font-family:'Raleway',sans-serif;font-weight:600;font-size:14px;
+    color:var(--navy);line-height:1.5;
+    border-left:4px solid var(--red);padding:2px 0 2px 15px;margin-bottom:16px;
+  }
+  .sec:nth-of-type(2) .core{border-color:var(--orange)}
+  .sec:nth-of-type(3) .core{border-color:var(--navy)}
+
+  ul{list-style:none}
+  li{font-size:13px;color:#3D4056;padding:6px 0 6px 22px;position:relative;line-height:1.5}
+  li::before{content:"";position:absolute;left:3px;top:12px;width:7px;height:7px;border-radius:50%;background:var(--orange)}
+  li b{color:var(--navy);font-weight:600}
+
+  .foot{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    margin-top:26px;padding-top:16px;border-top:1px solid var(--line);
+    font-family:'Poppins',sans-serif;font-size:10.5px;letter-spacing:.4px;color:var(--muted);
+  }
+  .foot .tag{color:var(--navy);font-weight:600;font-style:italic}
+  .foot .dot{color:var(--orange);font-weight:800}
+
+  @media (max-width:620px){
+    .map{grid-template-columns:1fr}
+    .hero{padding:30px 24px 28px}
+    .sec{padding:22px 20px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .sec{animation:none;opacity:1;transform:none}
+  }
+  @media print{
+    body{background:#fff;padding:0}
+    .sec{animation:none;opacity:1;transform:none;break-inside:avoid;border-color:#ddd}
+    .hero{border-radius:0}
+    .hero .glow{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="glow"></div>
+    <div class="wordmark"><span class="amg">AMG</span><span class="dot">.</span></div>
+    <div class="hero-title">Estrategia <span class="accent">vigente</span></div>
+    <p class="thesis">Fotografía del rumbo en los tres frentes revisados esta semana. Visibilidad de dirección y estado —no detalle operativo. Cada frente se etiqueta según su madurez real.</p>
+    <div class="hero-meta">
+      <span>Resumen para <b>Socios</b></span>
+      <span>Dirección General</span>
+      <span>Semana <b>29 Jun – 5 Jul 2026</b></span>
+    </div>
+  </header>
+
+  <div class="map">
+    <div class="map-item">
+      <div class="map-eyebrow">Frente 01</div>
+      <div class="map-name">Dirección General</div>
+      <span class="state op">Sistema en operación</span>
+    </div>
+    <div class="map-item">
+      <div class="map-eyebrow">Frente 02</div>
+      <div class="map-name">Dirección Gastronómica</div>
+      <span class="state ex">En ejecución</span>
+    </div>
+    <div class="map-item">
+      <div class="map-eyebrow">Frente 03</div>
+      <div class="map-name">Mantenimiento y Limpieza</div>
+      <span class="state aj">En operación · ajuste en piloto</span>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div>
+        <div class="sec-eyebrow"><span class="idx">01</span><span class="d"></span>Gobierno del grupo</div>
+        <h2>Dirección General</h2>
+      </div>
+      <span class="state op state-inline">Sistema en operación</span>
+    </div>
+    <div class="core">El sistema ejecuta; la DG define foco y desbloquea. El CEO no es cuello de botella.</div>
+    <ul>
+      <li>El CEO custodia objetivos puntuales de nivel DG y responde <b>toda</b> la comunicación en menos de 24h.</li>
+      <li>Shi empuja únicamente los objetivos que cruzan a nivel DG —los cruciales, no todos los del área.</li>
+      <li>Cada marca tiene prioridades del mes que se traducen en objetivos acotados y empuje enfocado.</li>
+      <li>Juntas semanales rotativas: <b>3–4 áreas</b> de Corporativo, con agenda y minuta, cerrando con acciones concretas; algunas suben a DG.</li>
+      <li>Todo vive en Asana. Juntas extraordinarias cuando el foco lo pide. Los temas relevantes suben a socios.</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div>
+        <div class="sec-eyebrow"><span class="idx">02</span><span class="d"></span>Producto</div>
+        <h2>Dirección Gastronómica</h2>
+      </div>
+      <span class="state ex state-inline">En ejecución</span>
+    </div>
+    <div class="core">Patricio toma las riendas. El área pasa de desarrollar recetas a decidir sobre todo lo que afecta el producto.</div>
+    <ul>
+      <li>Ritmo de pruebas establecido; programa de desarrollo y mejora por marca acotado a <b>5 semanas</b>.</li>
+      <li>Objetivo: llevar el producto de cada marca a su mejor versión posible, documentado y supervisado.</li>
+      <li>Alcance ampliado: entrevistas de personal clave de cocina, distribución de cocinas nuevas, validación de proveedores y equipo.</li>
+      <li>Canales de coordinación con las demás áreas ya definidos.</li>
+      <li>Apertura de <b>Kab Khao</b> (modelo de restaurante nuevo): los Chefs Germán y Luis aportan con un alcance muy por encima de recetas.</li>
+      <li>La visión está clara; el reto ahora es llevarla a ejecución total.</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div>
+        <div class="sec-eyebrow"><span class="idx">03</span><span class="d"></span>Infraestructura</div>
+        <h2>Mantenimiento y Limpieza</h2>
+      </div>
+      <span class="state aj state-inline">Ajuste en piloto</span>
+    </div>
+    <div class="core">El área ya opera. El atraso —en buena parte de personal, ya en atención— se ataca por dos frentes: contratar lo necesario <b>y</b> subir la eficiencia. No solo más manos.</div>
+    <ul>
+      <li><b>Dos frentes en paralelo:</b> cubrir el faltante de personal y rediseñar el flujo. Contratar sin mejorar la eficiencia sería pedir de más con mucha hambre —terminas con plantilla inflada.</li>
+      <li><b>1–2 técnicos en moto</b> dedicados a emergencias y a lo que pone en riesgo la operación.</li>
+      <li>Piloto por sucursal: levantamiento completo → checklist que separa mantenimiento de proyectos especiales → plan de recursos con <b>justificación financiera al costo más eficiente</b>, que Finanzas aprueba antes de mandar cuadrilla.</li>
+      <li>Ejecución concentrada: en <b>1–2 días</b> se atiende TODO en la sucursal porque ya se sabe qué llevar y qué comprar.</li>
+      <li>Ciclo mensual sucursal por sucursal (incluye CDP y oficinas). Con preventivo, tareas y emergencias bajan en el 2º–3er ciclo.</li>
+      <li>Da visibilidad clara de la inversión mensual en mantenimiento. Producto final: <b>sucursales impecables y operacionales.</b></li>
+    </ul>
+  </section>
+
+  <div class="foot">
+    <span>AMG · Dirección General — Documento interno para socios</span>
+    <span class="tag">Yo defino el foco, el sistema ejecuta<span class="dot">.</span></span>
+  </div>
+
+</div>
+</body>
+</html>
